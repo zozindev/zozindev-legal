@@ -7,6 +7,7 @@ Static legal pages for zozindev Apps in Toss mini apps.
 - `/terms/` - Common Terms of Service
 - `/privacy/` - Common Privacy Policy
 - `/apps/dutchpay-board/privacy/` - App-specific privacy notice for DutchPay Board
+- `/apps/summer-test/privacy/` - App-specific privacy notice for Summer Type Test
 
 ## Cloudflare Pages
 
@@ -14,4 +15,3 @@ Static legal pages for zozindev Apps in Toss mini apps.
 - Build command: empty
 - Build output directory: `/`
 - Custom domain: `legal.zozindev.com`
-
